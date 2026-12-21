@@ -1,0 +1,310 @@
+[
+  {
+    "student_id": "STU01",
+    "name": "Ayesha Khan",
+    "cgpa": 3.45,
+    "current_semester": 5,
+    "passed_courses": [
+      "CS101",
+      "AI101",
+      "CS100",
+      "MATH101",
+      "HU100",
+      "PHY101",
+      "CS112",
+      "CS121",
+      "MATH121",
+      "MATH102",
+      "HU101",
+      "EE227",
+      "CS201",
+      "CS220",
+      "MATH222",
+      "AI201",
+      "MGT101",
+      "CS212",
+      "CS250",
+      "CS230",
+      "AI211",
+      "MATH361"
+    ],
+    "failed_courses": [],
+    "enrolled_courses": [
+      "CS330",
+      "SE200"
+    ]
+  },
+  {
+    "student_id": "STU02",
+    "name": "Bilal Ahmed",
+    "cgpa": 1.85,
+    "current_semester": 5,
+    "passed_courses": [
+      "CS101",
+      "AI101",
+      "CS100",
+      "MATH101",
+      "HU100",
+      "PHY101",
+      "CS112",
+      "CS121",
+      "MATH121",
+      "MATH102",
+      "HU101",
+      "EE227",
+      "CS220",
+      "MATH222",
+      "AI201",
+      "MGT101",
+      "MATH361"
+    ],
+    "failed_courses": [
+      "CS201"
+    ],
+    "enrolled_courses": [
+      "HU212"
+    ]
+  },
+  {
+    "student_id": "STU03",
+    "name": "Sara Malik",
+    "cgpa": 3.8,
+    "current_semester": 7,
+    "passed_courses": [
+      "CS101",
+      "AI101",
+      "CS100",
+      "MATH101",
+      "HU100",
+      "PHY101",
+      "CS112",
+      "CS121",
+      "MATH121",
+      "MATH102",
+      "HU101",
+      "EE227",
+      "CS201",
+      "CS220",
+      "MATH222",
+      "AI201",
+      "MGT101",
+      "CS212",
+      "CS250",
+      "CS230",
+      "AI211",
+      "MATH361",
+      "CS320",
+      "CS348",
+      "CS351",
+      "CS330",
+      "SE200",
+      "CS370",
+      "CS380",
+      "AI332",
+      "CS360",
+      "HU212",
+      "AI405",
+      "AI420"
+    ],
+    "failed_courses": [],
+    "enrolled_courses": [
+      "AI491",
+      "AI450",
+      "AI470"
+    ]
+  },
+  {
+    "student_id": "STU04",
+    "name": "Hamza Tariq",
+    "cgpa": 1.95,
+    "current_semester": 5,
+    "passed_courses": [
+      "CS101",
+      "AI101",
+      "CS100",
+      "MATH101",
+      "HU100",
+      "PHY101",
+      "CS112",
+      "CS121",
+      "MATH121",
+      "MATH102",
+      "HU101",
+      "EE227",
+      "CS201",
+      "CS220",
+      "MATH222",
+      "AI201",
+      "MGT101",
+      "CS212",
+      "CS250",
+      "CS230",
+      "AI211",
+      "MATH361"
+    ],
+    "failed_courses": [],
+    "enrolled_courses": [
+      "CS330",
+      "SE200",
+      "HU212"
+    ]
+  },
+  {
+    "student_id": "STU05",
+    "name": "Fatima Noor",
+    "cgpa": 2.9,
+    "current_semester": 5,
+    "passed_courses": [
+      "CS101",
+      "AI101",
+      "CS100",
+      "MATH101",
+      "HU100",
+      "PHY101",
+      "CS112",
+      "CS121",
+      "MATH121",
+      "MATH102",
+      "HU101",
+      "EE227",
+      "CS201",
+      "CS220",
+      "MATH222",
+      "AI201",
+      "MGT101",
+      "CS212",
+      "CS250",
+      "CS230",
+      "AI211",
+      "MATH361"
+    ],
+    "failed_courses": [],
+    "enrolled_courses": [
+      "CS330",
+      "SE200",
+      "CS320",
+      "CS348",
+      "CS351"
+    ]
+  },
+  {
+    "student_id": "STU06",
+    "name": "Usman Ali",
+    "cgpa": 2.4,
+    "current_semester": 5,
+    "passed_courses": [
+      "CS101",
+      "AI101",
+      "CS100",
+      "MATH101",
+      "HU100",
+      "PHY101",
+      "CS112",
+      "CS121",
+      "MATH102",
+      "HU101",
+      "EE227",
+      "CS201",
+      "CS220",
+      "MATH222",
+      "AI201",
+      "MGT101",
+      "CS212",
+      "CS250",
+      "CS230",
+      "AI211"
+    ],
+    "failed_courses": [
+      "MATH121"
+    ],
+    "enrolled_courses": [
+      "SE200"
+    ]
+  },
+  {
+    "student_id": "STU07",
+    "name": "Zainab Raza",
+    "cgpa": 2.75,
+    "current_semester": 6,
+    "passed_courses": [
+      "CS101",
+      "AI101",
+      "CS100",
+      "MATH101",
+      "HU100",
+      "PHY101",
+      "CS112",
+      "CS121",
+      "MATH121",
+      "MATH102",
+      "HU101",
+      "EE227",
+      "CS201",
+      "CS220",
+      "MATH222",
+      "AI201",
+      "MGT101",
+      "CS212",
+      "CS250",
+      "CS230",
+      "AI211",
+      "MATH361",
+      "CS320",
+      "CS348",
+      "CS351",
+      "SE200"
+    ],
+    "failed_courses": [
+      "CS330"
+    ],
+    "enrolled_courses": [
+      "CS370"
+    ]
+  },
+  {
+    "student_id": "STU08",
+    "name": "Omar Farooq",
+    "cgpa": 3.1,
+    "current_semester": 3,
+    "passed_courses": [
+      "CS101",
+      "AI101",
+      "CS100",
+      "MATH101",
+      "HU100",
+      "PHY101",
+      "CS112",
+      "CS121",
+      "MATH121",
+      "MATH102",
+      "HU101",
+      "EE227"
+    ],
+    "failed_courses": [],
+    "enrolled_courses": [
+      "CS201",
+      "CS220",
+      "MATH222"
+    ]
+  },
+  {
+    "student_id": "STU09",
+    "name": "Hira Shah",
+    "cgpa": 2.0,
+    "current_semester": 3,
+    "passed_courses": [],
+    "failed_courses": [],
+    "enrolled_courses": []
+  },
+  {
+    "student_id": "STU10",
+    "name": "Danish Iqbal",
+    "cgpa": null,
+    "current_semester": 2,
+    "passed_courses": [
+      "CS101"
+    ],
+    "failed_courses": [],
+    "enrolled_courses": []
+  }
+]

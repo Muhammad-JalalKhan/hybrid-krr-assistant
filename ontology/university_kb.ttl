@@ -1,0 +1,710 @@
+@prefix bsai: <http://nust.edu.pk/krr/bsai#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+bsai:AI430 a bsai:Course,
+        bsai:ElectiveCourse ;
+    bsai:courseCode "AI430" ;
+    bsai:courseTitle "Robotics" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:AI211,
+        bsai:MATH361 ;
+    bsai:offeredInSemester 6 .
+
+bsai:AI440 a bsai:Course,
+        bsai:ElectiveCourse ;
+    bsai:courseCode "AI440" ;
+    bsai:courseTitle "Generative AI" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:CS380 ;
+    bsai:offeredInSemester 7 .
+
+bsai:AI460 a bsai:Course,
+        bsai:ElectiveCourse ;
+    bsai:courseCode "AI460" ;
+    bsai:courseTitle "Big Data Analytics" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:AI420 ;
+    bsai:offeredInSemester 7 .
+
+bsai:AI480 a bsai:Course,
+        bsai:ElectiveCourse ;
+    bsai:courseCode "AI480" ;
+    bsai:courseTitle "Autonomous Agents" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:AI405 ;
+    bsai:offeredInSemester 8 .
+
+bsai:AI481 a bsai:Course,
+        bsai:ElectiveCourse ;
+    bsai:courseCode "AI481" ;
+    bsai:courseTitle "Speech Processing" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:CS380 ;
+    bsai:offeredInSemester 8 .
+
+bsai:AI492 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "AI492" ;
+    bsai:courseTitle "Final Year Project II" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:AI491 ;
+    bsai:offeredInSemester 8 .
+
+bsai:GoodStanding a owl:Class ;
+    rdfs:subClassOf bsai:AcademicStanding .
+
+bsai:HU222 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "HU222" ;
+    bsai:courseTitle "Professional Ethics" ;
+    bsai:hasCreditHours 2 ;
+    bsai:offeredInSemester 7 .
+
+bsai:MGT271 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "MGT271" ;
+    bsai:courseTitle "Entrepreneurship" ;
+    bsai:hasCreditHours 2 ;
+    bsai:hasDirectPrerequisite bsai:MGT101 ;
+    bsai:offeredInSemester 8 .
+
+bsai:PolicyRule a owl:Class .
+
+bsai:ProbationStanding a owl:Class ;
+    rdfs:subClassOf bsai:AcademicStanding .
+
+bsai:STU01 a bsai:Student ;
+    bsai:currentSemester 5 ;
+    bsai:enrolledIn bsai:CS330,
+        bsai:SE200 ;
+    bsai:hasCGPA "3.45"^^xsd:float ;
+    bsai:passedCourse bsai:AI101,
+        bsai:AI201,
+        bsai:AI211,
+        bsai:CS100,
+        bsai:CS101,
+        bsai:CS112,
+        bsai:CS121,
+        bsai:CS201,
+        bsai:CS212,
+        bsai:CS220,
+        bsai:CS230,
+        bsai:CS250,
+        bsai:EE227,
+        bsai:HU100,
+        bsai:HU101,
+        bsai:MATH101,
+        bsai:MATH102,
+        bsai:MATH121,
+        bsai:MATH222,
+        bsai:MATH361,
+        bsai:MGT101,
+        bsai:PHY101 ;
+    bsai:studentName "Ayesha Khan" .
+
+bsai:STU02 a bsai:Student ;
+    bsai:currentSemester 5 ;
+    bsai:enrolledIn bsai:HU212 ;
+    bsai:failedCourse bsai:CS201 ;
+    bsai:hasCGPA "1.85"^^xsd:float ;
+    bsai:passedCourse bsai:AI101,
+        bsai:AI201,
+        bsai:CS100,
+        bsai:CS101,
+        bsai:CS112,
+        bsai:CS121,
+        bsai:CS220,
+        bsai:EE227,
+        bsai:HU100,
+        bsai:HU101,
+        bsai:MATH101,
+        bsai:MATH102,
+        bsai:MATH121,
+        bsai:MATH222,
+        bsai:MATH361,
+        bsai:MGT101,
+        bsai:PHY101 ;
+    bsai:studentName "Bilal Ahmed" .
+
+bsai:STU03 a bsai:Student ;
+    bsai:currentSemester 7 ;
+    bsai:enrolledIn bsai:AI450,
+        bsai:AI470,
+        bsai:AI491 ;
+    bsai:hasCGPA "3.8"^^xsd:float ;
+    bsai:passedCourse bsai:AI101,
+        bsai:AI201,
+        bsai:AI211,
+        bsai:AI332,
+        bsai:AI405,
+        bsai:AI420,
+        bsai:CS100,
+        bsai:CS101,
+        bsai:CS112,
+        bsai:CS121,
+        bsai:CS201,
+        bsai:CS212,
+        bsai:CS220,
+        bsai:CS230,
+        bsai:CS250,
+        bsai:CS320,
+        bsai:CS330,
+        bsai:CS348,
+        bsai:CS351,
+        bsai:CS360,
+        bsai:CS370,
+        bsai:CS380,
+        bsai:EE227,
+        bsai:HU100,
+        bsai:HU101,
+        bsai:HU212,
+        bsai:MATH101,
+        bsai:MATH102,
+        bsai:MATH121,
+        bsai:MATH222,
+        bsai:MATH361,
+        bsai:MGT101,
+        bsai:PHY101,
+        bsai:SE200 ;
+    bsai:studentName "Sara Malik" .
+
+bsai:STU04 a bsai:Student ;
+    bsai:currentSemester 5 ;
+    bsai:enrolledIn bsai:CS330,
+        bsai:HU212,
+        bsai:SE200 ;
+    bsai:hasCGPA "1.95"^^xsd:float ;
+    bsai:passedCourse bsai:AI101,
+        bsai:AI201,
+        bsai:AI211,
+        bsai:CS100,
+        bsai:CS101,
+        bsai:CS112,
+        bsai:CS121,
+        bsai:CS201,
+        bsai:CS212,
+        bsai:CS220,
+        bsai:CS230,
+        bsai:CS250,
+        bsai:EE227,
+        bsai:HU100,
+        bsai:HU101,
+        bsai:MATH101,
+        bsai:MATH102,
+        bsai:MATH121,
+        bsai:MATH222,
+        bsai:MATH361,
+        bsai:MGT101,
+        bsai:PHY101 ;
+    bsai:studentName "Hamza Tariq" .
+
+bsai:STU05 a bsai:Student ;
+    bsai:currentSemester 5 ;
+    bsai:enrolledIn bsai:CS320,
+        bsai:CS330,
+        bsai:CS348,
+        bsai:CS351,
+        bsai:SE200 ;
+    bsai:hasCGPA "2.9"^^xsd:float ;
+    bsai:passedCourse bsai:AI101,
+        bsai:AI201,
+        bsai:AI211,
+        bsai:CS100,
+        bsai:CS101,
+        bsai:CS112,
+        bsai:CS121,
+        bsai:CS201,
+        bsai:CS212,
+        bsai:CS220,
+        bsai:CS230,
+        bsai:CS250,
+        bsai:EE227,
+        bsai:HU100,
+        bsai:HU101,
+        bsai:MATH101,
+        bsai:MATH102,
+        bsai:MATH121,
+        bsai:MATH222,
+        bsai:MATH361,
+        bsai:MGT101,
+        bsai:PHY101 ;
+    bsai:studentName "Fatima Noor" .
+
+bsai:STU06 a bsai:Student ;
+    bsai:currentSemester 5 ;
+    bsai:enrolledIn bsai:SE200 ;
+    bsai:failedCourse bsai:MATH121 ;
+    bsai:hasCGPA "2.4"^^xsd:float ;
+    bsai:passedCourse bsai:AI101,
+        bsai:AI201,
+        bsai:AI211,
+        bsai:CS100,
+        bsai:CS101,
+        bsai:CS112,
+        bsai:CS121,
+        bsai:CS201,
+        bsai:CS212,
+        bsai:CS220,
+        bsai:CS230,
+        bsai:CS250,
+        bsai:EE227,
+        bsai:HU100,
+        bsai:HU101,
+        bsai:MATH101,
+        bsai:MATH102,
+        bsai:MATH222,
+        bsai:MGT101,
+        bsai:PHY101 ;
+    bsai:studentName "Usman Ali" .
+
+bsai:STU07 a bsai:Student ;
+    bsai:currentSemester 6 ;
+    bsai:enrolledIn bsai:CS370 ;
+    bsai:failedCourse bsai:CS330 ;
+    bsai:hasCGPA "2.75"^^xsd:float ;
+    bsai:passedCourse bsai:AI101,
+        bsai:AI201,
+        bsai:AI211,
+        bsai:CS100,
+        bsai:CS101,
+        bsai:CS112,
+        bsai:CS121,
+        bsai:CS201,
+        bsai:CS212,
+        bsai:CS220,
+        bsai:CS230,
+        bsai:CS250,
+        bsai:CS320,
+        bsai:CS348,
+        bsai:CS351,
+        bsai:EE227,
+        bsai:HU100,
+        bsai:HU101,
+        bsai:MATH101,
+        bsai:MATH102,
+        bsai:MATH121,
+        bsai:MATH222,
+        bsai:MATH361,
+        bsai:MGT101,
+        bsai:PHY101,
+        bsai:SE200 ;
+    bsai:studentName "Zainab Raza" .
+
+bsai:STU08 a bsai:Student ;
+    bsai:currentSemester 3 ;
+    bsai:enrolledIn bsai:CS201,
+        bsai:CS220,
+        bsai:MATH222 ;
+    bsai:hasCGPA "3.1"^^xsd:float ;
+    bsai:passedCourse bsai:AI101,
+        bsai:CS100,
+        bsai:CS101,
+        bsai:CS112,
+        bsai:CS121,
+        bsai:EE227,
+        bsai:HU100,
+        bsai:HU101,
+        bsai:MATH101,
+        bsai:MATH102,
+        bsai:MATH121,
+        bsai:PHY101 ;
+    bsai:studentName "Omar Farooq" .
+
+bsai:STU09 a bsai:Student ;
+    bsai:currentSemester 3 ;
+    bsai:hasCGPA "2.0"^^xsd:float ;
+    bsai:studentName "Hira Shah" .
+
+bsai:STU10 a bsai:Student ;
+    bsai:currentSemester 2 ;
+    bsai:passedCourse bsai:CS101 ;
+    bsai:studentName "Danish Iqbal" .
+
+bsai:courseCode a owl:DatatypeProperty ;
+    rdfs:domain bsai:Course ;
+    rdfs:range xsd:string .
+
+bsai:courseTitle a owl:DatatypeProperty ;
+    rdfs:domain bsai:Course ;
+    rdfs:range xsd:string .
+
+bsai:currentSemester a owl:DatatypeProperty ;
+    rdfs:domain bsai:Student ;
+    rdfs:range xsd:integer .
+
+bsai:eligibleFor a owl:ObjectProperty ;
+    rdfs:domain bsai:Student ;
+    rdfs:range bsai:Course .
+
+bsai:enrolledIn a owl:ObjectProperty ;
+    rdfs:domain bsai:Student ;
+    rdfs:range bsai:Course .
+
+bsai:failedCourse a owl:ObjectProperty ;
+    rdfs:domain bsai:Student ;
+    rdfs:range bsai:Course .
+
+bsai:hasCGPA a owl:DatatypeProperty ;
+    rdfs:domain bsai:Student ;
+    rdfs:range xsd:float .
+
+bsai:hasCorequisite a owl:ObjectProperty ;
+    rdfs:domain bsai:Course ;
+    rdfs:range bsai:Course .
+
+bsai:hasCreditHours a owl:DatatypeProperty ;
+    rdfs:domain bsai:Course ;
+    rdfs:range xsd:integer .
+
+bsai:hasDirectPrerequisite a owl:ObjectProperty ;
+    rdfs:domain bsai:Course ;
+    rdfs:range bsai:Course ;
+    rdfs:subPropertyOf bsai:hasPrerequisite .
+
+bsai:hasStanding a owl:ObjectProperty ;
+    rdfs:domain bsai:Student ;
+    rdfs:range bsai:AcademicStanding .
+
+bsai:ineligibleFor a owl:ObjectProperty ;
+    rdfs:domain bsai:Student ;
+    rdfs:range bsai:Course .
+
+bsai:maxAllowedCredits a owl:DatatypeProperty ;
+    rdfs:domain bsai:Student ;
+    rdfs:range xsd:integer .
+
+bsai:mustRepeat a owl:ObjectProperty ;
+    rdfs:domain bsai:Student ;
+    rdfs:range bsai:Course .
+
+bsai:offeredInSemester a owl:DatatypeProperty ;
+    rdfs:domain bsai:Course ;
+    rdfs:range xsd:integer .
+
+bsai:passedCourse a owl:ObjectProperty ;
+    rdfs:domain bsai:Student ;
+    rdfs:range bsai:Course .
+
+bsai:studentName a owl:DatatypeProperty ;
+    rdfs:domain bsai:Student ;
+    rdfs:range xsd:string .
+
+bsai:AI332 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "AI332" ;
+    bsai:courseTitle "Parallel and Distributed Computing" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:CS230 ;
+    bsai:offeredInSemester 6 .
+
+bsai:AI450 a bsai:Course,
+        bsai:ElectiveCourse ;
+    bsai:courseCode "AI450" ;
+    bsai:courseTitle "MLOps" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:CS351,
+        bsai:SE200 ;
+    bsai:offeredInSemester 7 .
+
+bsai:AI470 a bsai:Course,
+        bsai:ElectiveCourse ;
+    bsai:courseCode "AI470" ;
+    bsai:courseTitle "Explainable AI" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:CS320,
+        bsai:CS348 ;
+    bsai:offeredInSemester 7 .
+
+bsai:CS360 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "CS360" ;
+    bsai:courseTitle "Information Security" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:CS330 ;
+    bsai:offeredInSemester 6 .
+
+bsai:hasPrerequisite a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:domain bsai:Course ;
+    rdfs:range bsai:Course .
+
+bsai:AI405 a bsai:Course,
+        bsai:ElectiveCourse ;
+    bsai:courseCode "AI405" ;
+    bsai:courseTitle "Reinforcement Learning" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:CS351 ;
+    bsai:offeredInSemester 6 .
+
+bsai:AI420 a bsai:Course,
+        bsai:ElectiveCourse ;
+    bsai:courseCode "AI420" ;
+    bsai:courseTitle "Data Mining" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:CS212,
+        bsai:MATH222 ;
+    bsai:offeredInSemester 6 .
+
+bsai:AI491 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "AI491" ;
+    bsai:courseTitle "Final Year Project I" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:CS351,
+        bsai:SE200 ;
+    bsai:offeredInSemester 7 .
+
+bsai:CS370 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "CS370" ;
+    bsai:courseTitle "Computer Vision" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:CS320,
+        bsai:CS351 ;
+    bsai:offeredInSemester 6 .
+
+bsai:AcademicStanding a owl:Class .
+
+bsai:CS380 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "CS380" ;
+    bsai:courseTitle "Natural Language Processing" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:CS320,
+        bsai:CS351 ;
+    bsai:offeredInSemester 6 .
+
+bsai:HU212 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "HU212" ;
+    bsai:courseTitle "Technical and Business Writing" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:HU101 ;
+    bsai:offeredInSemester 6 .
+
+bsai:CS348 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "CS348" ;
+    bsai:courseTitle "Knowledge Representation and Reasoning" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:AI211,
+        bsai:CS121 ;
+    bsai:offeredInSemester 5 .
+
+bsai:CS250 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "CS250" ;
+    bsai:courseTitle "Design and Analysis of Algorithms" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:CS121,
+        bsai:CS201 ;
+    bsai:offeredInSemester 4 .
+
+bsai:CS320 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "CS320" ;
+    bsai:courseTitle "Artificial Neural Networks and Deep Learning" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:CS201,
+        bsai:MATH121 ;
+    bsai:offeredInSemester 5 .
+
+bsai:CS330 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "CS330" ;
+    bsai:courseTitle "Computer Networks" ;
+    bsai:hasCreditHours 4 ;
+    bsai:hasDirectPrerequisite bsai:CS230 ;
+    bsai:offeredInSemester 5 .
+
+bsai:CS212 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "CS212" ;
+    bsai:courseTitle "Database Systems" ;
+    bsai:hasCreditHours 4 ;
+    bsai:hasDirectPrerequisite bsai:CS201 ;
+    bsai:offeredInSemester 4 .
+
+bsai:MATH361 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "MATH361" ;
+    bsai:courseTitle "Numerical Methods" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:MATH102,
+        bsai:MATH121 ;
+    bsai:offeredInSemester 4 .
+
+bsai:AI101 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "AI101" ;
+    bsai:courseTitle "Introduction to Artificial Intelligence" ;
+    bsai:hasCreditHours 2 ;
+    bsai:offeredInSemester 1 .
+
+bsai:AI201 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "AI201" ;
+    bsai:courseTitle "Programming for AI" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:CS112 ;
+    bsai:offeredInSemester 3 .
+
+bsai:CS100 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "CS100" ;
+    bsai:courseTitle "Applications of ICT" ;
+    bsai:hasCreditHours 3 ;
+    bsai:offeredInSemester 1 .
+
+bsai:CS230 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "CS230" ;
+    bsai:courseTitle "Operating Systems" ;
+    bsai:hasCreditHours 4 ;
+    bsai:hasDirectPrerequisite bsai:CS201,
+        bsai:CS220 ;
+    bsai:offeredInSemester 4 .
+
+bsai:CS351 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "CS351" ;
+    bsai:courseTitle "Machine Learning" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:AI211,
+        bsai:MATH121,
+        bsai:MATH222 ;
+    bsai:offeredInSemester 5 .
+
+bsai:MGT101 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "MGT101" ;
+    bsai:courseTitle "Principles of Management" ;
+    bsai:hasCreditHours 3 ;
+    bsai:offeredInSemester 3 .
+
+bsai:PHY101 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "PHY101" ;
+    bsai:courseTitle "Applied Physics" ;
+    bsai:hasCreditHours 3 ;
+    bsai:offeredInSemester 1 .
+
+bsai:SE200 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "SE200" ;
+    bsai:courseTitle "Software Engineering" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:CS201 ;
+    bsai:offeredInSemester 5 .
+
+bsai:AI211 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "AI211" ;
+    bsai:courseTitle "Artificial Intelligence" ;
+    bsai:hasCreditHours 4 ;
+    bsai:hasDirectPrerequisite bsai:AI201,
+        bsai:CS201 ;
+    bsai:offeredInSemester 4 .
+
+bsai:CS220 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "CS220" ;
+    bsai:courseTitle "Computer Organization and Assembly" ;
+    bsai:hasCreditHours 4 ;
+    bsai:hasDirectPrerequisite bsai:EE227 ;
+    bsai:offeredInSemester 3 .
+
+bsai:EE227 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "EE227" ;
+    bsai:courseTitle "Digital Logic Design" ;
+    bsai:hasCreditHours 4 ;
+    bsai:offeredInSemester 2 .
+
+bsai:ElectiveCourse a owl:Class ;
+    rdfs:subClassOf bsai:Course .
+
+bsai:HU100 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "HU100" ;
+    bsai:courseTitle "Functional English" ;
+    bsai:hasCreditHours 3 ;
+    bsai:offeredInSemester 1 .
+
+bsai:HU101 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "HU101" ;
+    bsai:courseTitle "Expository Writing" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:HU100 ;
+    bsai:offeredInSemester 2 .
+
+bsai:MATH102 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "MATH102" ;
+    bsai:courseTitle "Multivariable Calculus" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:MATH101 ;
+    bsai:offeredInSemester 2 .
+
+bsai:CS101 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "CS101" ;
+    bsai:courseTitle "Programming Fundamentals" ;
+    bsai:hasCreditHours 4 ;
+    bsai:offeredInSemester 1 .
+
+bsai:CS112 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "CS112" ;
+    bsai:courseTitle "Object Oriented Programming" ;
+    bsai:hasCreditHours 4 ;
+    bsai:hasDirectPrerequisite bsai:CS101 ;
+    bsai:offeredInSemester 2 .
+
+bsai:CS121 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "CS121" ;
+    bsai:courseTitle "Discrete Structures" ;
+    bsai:hasCreditHours 3 ;
+    bsai:offeredInSemester 2 .
+
+bsai:MATH101 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "MATH101" ;
+    bsai:courseTitle "Calculus and Analytical Geometry" ;
+    bsai:hasCreditHours 3 ;
+    bsai:offeredInSemester 1 .
+
+bsai:MATH222 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "MATH222" ;
+    bsai:courseTitle "Probability and Statistics" ;
+    bsai:hasCreditHours 3 ;
+    bsai:hasDirectPrerequisite bsai:MATH101 ;
+    bsai:offeredInSemester 3 .
+
+bsai:MATH121 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "MATH121" ;
+    bsai:courseTitle "Linear Algebra" ;
+    bsai:hasCreditHours 3 ;
+    bsai:offeredInSemester 2 .
+
+bsai:CS201 a bsai:CoreCourse,
+        bsai:Course ;
+    bsai:courseCode "CS201" ;
+    bsai:courseTitle "Data Structures and Algorithms" ;
+    bsai:hasCreditHours 4 ;
+    bsai:hasDirectPrerequisite bsai:CS112 ;
+    bsai:offeredInSemester 3 .
+
+bsai:Student a owl:Class .
+
+bsai:CoreCourse a owl:Class ;
+    rdfs:subClassOf bsai:Course .
+
+bsai:Course a owl:Class .
+

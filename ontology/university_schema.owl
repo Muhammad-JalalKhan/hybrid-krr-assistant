@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#hasCreditHours">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/krr/bsai#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#PolicyRule">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#hasPrerequisite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/krr/bsai#Course"/>
+    <rdfs:range rdf:resource="http://nust.edu.pk/krr/bsai#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#failedCourse">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/krr/bsai#Student"/>
+    <rdfs:range rdf:resource="http://nust.edu.pk/krr/bsai#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#enrolledIn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/krr/bsai#Student"/>
+    <rdfs:range rdf:resource="http://nust.edu.pk/krr/bsai#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#GoodStanding">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/krr/bsai#AcademicStanding"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#hasDirectPrerequisite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/krr/bsai#Course"/>
+    <rdfs:range rdf:resource="http://nust.edu.pk/krr/bsai#Course"/>
+    <rdfs:subPropertyOf rdf:resource="http://nust.edu.pk/krr/bsai#hasPrerequisite"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#eligibleFor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/krr/bsai#Student"/>
+    <rdfs:range rdf:resource="http://nust.edu.pk/krr/bsai#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#studentName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/krr/bsai#Student"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#hasCGPA">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/krr/bsai#Student"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#passedCourse">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/krr/bsai#Student"/>
+    <rdfs:range rdf:resource="http://nust.edu.pk/krr/bsai#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#ineligibleFor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/krr/bsai#Student"/>
+    <rdfs:range rdf:resource="http://nust.edu.pk/krr/bsai#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#offeredInSemester">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/krr/bsai#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#hasStanding">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/krr/bsai#Student"/>
+    <rdfs:range rdf:resource="http://nust.edu.pk/krr/bsai#AcademicStanding"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#courseTitle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/krr/bsai#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#CoreCourse">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/krr/bsai#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#maxAllowedCredits">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/krr/bsai#Student"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#Student">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#currentSemester">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/krr/bsai#Student"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#Course">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#courseCode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/krr/bsai#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#hasCorequisite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/krr/bsai#Course"/>
+    <rdfs:range rdf:resource="http://nust.edu.pk/krr/bsai#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#ElectiveCourse">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/krr/bsai#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#ProbationStanding">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/krr/bsai#AcademicStanding"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#mustRepeat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/krr/bsai#Student"/>
+    <rdfs:range rdf:resource="http://nust.edu.pk/krr/bsai#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/krr/bsai#AcademicStanding">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
