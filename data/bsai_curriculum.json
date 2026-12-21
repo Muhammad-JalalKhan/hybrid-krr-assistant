@@ -1,0 +1,445 @@
+[
+  {
+    "course_code": "CS101",
+    "title": "Programming Fundamentals",
+    "credits": 4,
+    "semester": 1,
+    "type": "CoreCourse",
+    "direct_prerequisites": []
+  },
+  {
+    "course_code": "AI101",
+    "title": "Introduction to Artificial Intelligence",
+    "credits": 2,
+    "semester": 1,
+    "type": "CoreCourse",
+    "direct_prerequisites": []
+  },
+  {
+    "course_code": "CS100",
+    "title": "Applications of ICT",
+    "credits": 3,
+    "semester": 1,
+    "type": "CoreCourse",
+    "direct_prerequisites": []
+  },
+  {
+    "course_code": "MATH101",
+    "title": "Calculus and Analytical Geometry",
+    "credits": 3,
+    "semester": 1,
+    "type": "CoreCourse",
+    "direct_prerequisites": []
+  },
+  {
+    "course_code": "HU100",
+    "title": "Functional English",
+    "credits": 3,
+    "semester": 1,
+    "type": "CoreCourse",
+    "direct_prerequisites": []
+  },
+  {
+    "course_code": "PHY101",
+    "title": "Applied Physics",
+    "credits": 3,
+    "semester": 1,
+    "type": "CoreCourse",
+    "direct_prerequisites": []
+  },
+  {
+    "course_code": "CS112",
+    "title": "Object Oriented Programming",
+    "credits": 4,
+    "semester": 2,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "CS101"
+    ]
+  },
+  {
+    "course_code": "CS121",
+    "title": "Discrete Structures",
+    "credits": 3,
+    "semester": 2,
+    "type": "CoreCourse",
+    "direct_prerequisites": []
+  },
+  {
+    "course_code": "MATH121",
+    "title": "Linear Algebra",
+    "credits": 3,
+    "semester": 2,
+    "type": "CoreCourse",
+    "direct_prerequisites": []
+  },
+  {
+    "course_code": "MATH102",
+    "title": "Multivariable Calculus",
+    "credits": 3,
+    "semester": 2,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "MATH101"
+    ]
+  },
+  {
+    "course_code": "HU101",
+    "title": "Expository Writing",
+    "credits": 3,
+    "semester": 2,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "HU100"
+    ]
+  },
+  {
+    "course_code": "EE227",
+    "title": "Digital Logic Design",
+    "credits": 4,
+    "semester": 2,
+    "type": "CoreCourse",
+    "direct_prerequisites": []
+  },
+  {
+    "course_code": "CS201",
+    "title": "Data Structures and Algorithms",
+    "credits": 4,
+    "semester": 3,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "CS112"
+    ]
+  },
+  {
+    "course_code": "CS220",
+    "title": "Computer Organization and Assembly",
+    "credits": 4,
+    "semester": 3,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "EE227"
+    ]
+  },
+  {
+    "course_code": "MATH222",
+    "title": "Probability and Statistics",
+    "credits": 3,
+    "semester": 3,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "MATH101"
+    ]
+  },
+  {
+    "course_code": "AI201",
+    "title": "Programming for AI",
+    "credits": 3,
+    "semester": 3,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "CS112"
+    ]
+  },
+  {
+    "course_code": "MGT101",
+    "title": "Principles of Management",
+    "credits": 3,
+    "semester": 3,
+    "type": "CoreCourse",
+    "direct_prerequisites": []
+  },
+  {
+    "course_code": "CS212",
+    "title": "Database Systems",
+    "credits": 4,
+    "semester": 4,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "CS201"
+    ]
+  },
+  {
+    "course_code": "CS250",
+    "title": "Design and Analysis of Algorithms",
+    "credits": 3,
+    "semester": 4,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "CS201",
+      "CS121"
+    ]
+  },
+  {
+    "course_code": "CS230",
+    "title": "Operating Systems",
+    "credits": 4,
+    "semester": 4,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "CS201",
+      "CS220"
+    ]
+  },
+  {
+    "course_code": "AI211",
+    "title": "Artificial Intelligence",
+    "credits": 4,
+    "semester": 4,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "AI201",
+      "CS201"
+    ]
+  },
+  {
+    "course_code": "MATH361",
+    "title": "Numerical Methods",
+    "credits": 3,
+    "semester": 4,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "MATH121",
+      "MATH102"
+    ]
+  },
+  {
+    "course_code": "CS320",
+    "title": "Artificial Neural Networks and Deep Learning",
+    "credits": 3,
+    "semester": 5,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "CS201",
+      "MATH121"
+    ]
+  },
+  {
+    "course_code": "CS348",
+    "title": "Knowledge Representation and Reasoning",
+    "credits": 3,
+    "semester": 5,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "AI211",
+      "CS121"
+    ]
+  },
+  {
+    "course_code": "CS351",
+    "title": "Machine Learning",
+    "credits": 3,
+    "semester": 5,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "AI211",
+      "MATH222",
+      "MATH121"
+    ]
+  },
+  {
+    "course_code": "CS330",
+    "title": "Computer Networks",
+    "credits": 4,
+    "semester": 5,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "CS230"
+    ]
+  },
+  {
+    "course_code": "SE200",
+    "title": "Software Engineering",
+    "credits": 3,
+    "semester": 5,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "CS201"
+    ]
+  },
+  {
+    "course_code": "CS370",
+    "title": "Computer Vision",
+    "credits": 3,
+    "semester": 6,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "CS351",
+      "CS320"
+    ]
+  },
+  {
+    "course_code": "CS380",
+    "title": "Natural Language Processing",
+    "credits": 3,
+    "semester": 6,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "CS351",
+      "CS320"
+    ]
+  },
+  {
+    "course_code": "AI332",
+    "title": "Parallel and Distributed Computing",
+    "credits": 3,
+    "semester": 6,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "CS230"
+    ]
+  },
+  {
+    "course_code": "CS360",
+    "title": "Information Security",
+    "credits": 3,
+    "semester": 6,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "CS330"
+    ]
+  },
+  {
+    "course_code": "AI405",
+    "title": "Reinforcement Learning",
+    "credits": 3,
+    "semester": 6,
+    "type": "ElectiveCourse",
+    "direct_prerequisites": [
+      "CS351"
+    ]
+  },
+  {
+    "course_code": "AI420",
+    "title": "Data Mining",
+    "credits": 3,
+    "semester": 6,
+    "type": "ElectiveCourse",
+    "direct_prerequisites": [
+      "CS212",
+      "MATH222"
+    ]
+  },
+  {
+    "course_code": "AI430",
+    "title": "Robotics",
+    "credits": 3,
+    "semester": 6,
+    "type": "ElectiveCourse",
+    "direct_prerequisites": [
+      "AI211",
+      "MATH361"
+    ]
+  },
+  {
+    "course_code": "HU212",
+    "title": "Technical and Business Writing",
+    "credits": 3,
+    "semester": 6,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "HU101"
+    ]
+  },
+  {
+    "course_code": "AI491",
+    "title": "Final Year Project I",
+    "credits": 3,
+    "semester": 7,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "CS351",
+      "SE200"
+    ]
+  },
+  {
+    "course_code": "AI440",
+    "title": "Generative AI",
+    "credits": 3,
+    "semester": 7,
+    "type": "ElectiveCourse",
+    "direct_prerequisites": [
+      "CS380"
+    ]
+  },
+  {
+    "course_code": "AI450",
+    "title": "MLOps",
+    "credits": 3,
+    "semester": 7,
+    "type": "ElectiveCourse",
+    "direct_prerequisites": [
+      "CS351",
+      "SE200"
+    ]
+  },
+  {
+    "course_code": "AI460",
+    "title": "Big Data Analytics",
+    "credits": 3,
+    "semester": 7,
+    "type": "ElectiveCourse",
+    "direct_prerequisites": [
+      "AI420"
+    ]
+  },
+  {
+    "course_code": "AI470",
+    "title": "Explainable AI",
+    "credits": 3,
+    "semester": 7,
+    "type": "ElectiveCourse",
+    "direct_prerequisites": [
+      "CS320",
+      "CS348"
+    ]
+  },
+  {
+    "course_code": "HU222",
+    "title": "Professional Ethics",
+    "credits": 2,
+    "semester": 7,
+    "type": "CoreCourse",
+    "direct_prerequisites": []
+  },
+  {
+    "course_code": "AI492",
+    "title": "Final Year Project II",
+    "credits": 3,
+    "semester": 8,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "AI491"
+    ]
+  },
+  {
+    "course_code": "AI480",
+    "title": "Autonomous Agents",
+    "credits": 3,
+    "semester": 8,
+    "type": "ElectiveCourse",
+    "direct_prerequisites": [
+      "AI405"
+    ]
+  },
+  {
+    "course_code": "MGT271",
+    "title": "Entrepreneurship",
+    "credits": 2,
+    "semester": 8,
+    "type": "CoreCourse",
+    "direct_prerequisites": [
+      "MGT101"
+    ]
+  },
+  {
+    "course_code": "AI481",
+    "title": "Speech Processing",
+    "credits": 3,
+    "semester": 8,
+    "type": "ElectiveCourse",
+    "direct_prerequisites": [
+      "CS380"
+    ]
+  }
+]
